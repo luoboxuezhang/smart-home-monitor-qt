@@ -9,8 +9,7 @@ int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
 
-    // Load Stylesheet
-    QFile file("style.qss");
+    QFile file(":/style.qss");
     if (file.open(QFile::ReadOnly | QFile::Text))
     {
         QTextStream stream(&file);
@@ -19,7 +18,7 @@ int main(int argc, char *argv[])
     }
     else
     {
-        qDebug() << "Failed to load style.qss";
+        qDebug() << "Failed to load style resource";
     }
 
     home w;

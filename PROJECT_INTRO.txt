@@ -15,6 +15,14 @@
 技术栈：
 Qt 6 / Qt Creator、C++17、Qt Widgets、Qt Network、Qt SQL、Qt Multimedia、SQLite、QCustomPlot、Coze 工作流、百度智能云人脸识别、阿里云 OSS。
 
+目录结构：
+src：业务源代码与界面逻辑。
+include：项目头文件。
+forms：Qt Designer 界面文件。
+resources：界面样式资源。
+tools：设备模拟与联调脚本。
+third_party/qcustomplot：QCustomPlot 第三方绘图库。
+
 运行配置：
 第三方服务凭据通过环境变量读取，源码不保存密钥。
 BAIDU_FACE_API_KEY
@@ -30,4 +38,4 @@ ALIYUN_OSS_ACCESS_KEY_SECRET
 ALIYUN_OSS_BUCKET
 ALIYUN_OSS_ENDPOINT
 
-使用 Qt Creator 打开 homeProject.pro 后构建运行。需要设备联调时，可先运行 device_simulator.py。
+使用 Qt Creator 打开 homeProject.pro 后构建运行。需要设备联调时，可先运行 tools/device_simulator.py。
