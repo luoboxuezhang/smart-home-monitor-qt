@@ -1,6 +1,6 @@
 # Smart Home Monitor
 
-吉林大学计算机科学与技术学院企业实训 Qt 开发实践项目，选题为“项目三：智能家居监控平台”。项目基于 Qt Widgets 构建桌面端家居监控系统，围绕设备控制、场景联动、历史数据、异常报警、系统设置等功能展开，并融合 Coze 工作流智能体、百度智能云人脸识别与阿里云 OSS 语音文件上传能力。
+吉林大学计算机科学与技术学院企业实训Qt开发实践项目，选题为“智能家居监控平台”。项目基于Qt Widgets构建桌面端家居监控系统，围绕设备控制、场景联动、历史数据、异常报警、系统设置等功能展开，并融合Coze工作流智能体、百度智能云人脸识别与阿里云OSS语音文件上传能力。
 
 ![首页总览](docs/images/03-dashboard-overview.png)
 
@@ -219,12 +219,6 @@ cd build
 qmake ..\homeProject.pro -spec win32-g++ CONFIG+=release
 mingw32-make -j2
 ```
-
-## 安全说明
-
-- 仓库不包含真实 API Key、Token、Secret、数据库文件和本地人脸数据。
-- `.gitignore` 已忽略 `.env`、SQLite 数据库、构建目录、可执行文件和 Qt Creator 本地配置。
-- 人脸识别、OSS 上传和 Coze 调用均依赖本机环境变量，请不要把个人密钥写入源码或提交到仓库。
 
 ## 项目定位
 
